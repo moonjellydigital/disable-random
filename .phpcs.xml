@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<ruleset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="DisableRandom" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/squizlabs/PHP_CodeSniffer/master/phpcs.xsd">
+
+  <!-- Only lint PHP files -->
+  <arg name="extensions" value="php"/>
+
+	<!-- Show sniff codes in all reports. -->
+	<arg value="ps"/>
+
+  <!-- Directories and third party library exclusions. -->
+	<exclude-pattern>/vendor/*</exclude-pattern>
+	<exclude-pattern>/node_modules/*</exclude-pattern>
+
+  <config name="minimum_wp_version" value="7.2"/>
+  <config name="testVersion" value="7.4-"/>
+
+  <rule ref="WordPress"/>
+  <rule ref="PHPCompatibilityWP"/>
+</ruleset>
