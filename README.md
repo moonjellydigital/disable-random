@@ -6,6 +6,8 @@ A WordPress must-use plugin that disables the [`/random/` endpoint](https://make
 
 Install and activate the plugin by adding the `disable-random.php` file located in this repo's `src/` directory to your `wp-content/mu-plugins` directory.
 
+If the plugin is installed after the site upgrades to WordPress 7.2 or newer, you will need to flush the permalinks to get `yoursite.com/random/` to 404.
+
 For general information on using must-use plugins see [Must-Use Plugins](https://developer.wordpress.org/advanced-administration/plugins/mu-plugins/) in the Advanced Administration Handbook on WordPress.org.
 
 ## Development
